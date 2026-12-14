@@ -1,8 +1,12 @@
 format: fog-catalog/1
 name: fog-apps
 title: Fog apps
-description: 'Apps built for fog and published for anyone to run: Fin, a household finance hub.'
+description: 'Apps built for fog and published for anyone to run: Stream, a video player; Fin, a household finance hub; and Glass, which watches over the rest.'
 featured:
+  - stream
   - fin
+  - glass
 order:
+  - stream
   - fin
+  - glass

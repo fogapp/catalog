@@ -1,7 +1,7 @@
 # fog-apps
 
 The apps built for [fog](https://github.com/fogapp/fog) that are published
-for anyone to run. For now that is Fin. Every fog reads this catalog out of
+for anyone to run: Stream, Fin and Glass. Every fog reads this catalog out of
 the box, and its apps install directly.
 
 Apps built for fog that aren't published yet live in a private catalog
@@ -12,6 +12,7 @@ This is a `fog-catalog/1` catalog. The format is fog's
 
 ```
 catalog.yaml          name, what's featured, display order
+packs.yaml            the uses fog's setup offers, from this catalog and fog-catalog
 apps/<id>/app.yaml    one app: spec, install options, listing, footprint
 apps/<id>/tile.svg    its tile
 ```

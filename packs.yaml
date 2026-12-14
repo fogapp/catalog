@@ -1,5 +1,48 @@
-# What fog needs to know of these apps before it installs them, which an older
-# fog would refuse in an app.yaml (fog: docs/catalog-contract.md, "packs.yaml").
+# What fog's setup offers under "How will you use Fog?", and what fog needs to
+# know of single apps that an older fog would refuse in an app.yaml
+# (fog: docs/catalog-contract.md, "packs.yaml"). Only published apps: these are
+# from this catalog and fog-catalog, which every fog reads. Each must install
+# without asking anything.
+packs:
+  - id: video
+    title: Watch videos
+    blurb: Play your movies, shows and YouTube channels.
+    apps: [stream]
+  - id: music
+    title: Listen to music
+    blurb: Stream your own collection to any device.
+    apps: [navidrome]
+  - id: books
+    title: Read books
+    blurb: Keep your ebooks and audiobooks in one library.
+    apps: [bookorbit]
+  - id: photos
+    title: Keep photos
+    blurb: Back up your phone and browse it all.
+    apps: [immich]
+  - id: money
+    title: Track money
+    blurb: See accounts, budgets and net worth.
+    apps: [fin]
+  - id: home
+    title: Run the house
+    blurb: Control lights, climate and automations.
+    apps: [homeassistant]
+  - id: developer
+    title: Build software
+    blurb: Host Git repositories and watch how apps run.
+    apps: [gitea, glass]
+
+# What's left for a person once an app is running, which setup lists last.
+firstSteps:
+  stream: Choose your video folders
+  navidrome: Create your account
+  bookorbit: Create your account
+  immich: Create your account
+  fin: Connect a bank
+  homeassistant: Create your account
+  gitea: Create your account
+  glass: Create your account
 
 # Fin's passkeys need an https address, so nobody can sign in to it on a fog
 # without a domain.
