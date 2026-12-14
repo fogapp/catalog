@@ -1,0 +1,6 @@
+# What fog needs to know of these apps before it installs them, which an older
+# fog would refuse in an app.yaml (fog: docs/catalog-contract.md, "packs.yaml").
+
+# Fin's passkeys need an https address, so nobody can sign in to it on a fog
+# without a domain.
+needsDomain: [fin]
