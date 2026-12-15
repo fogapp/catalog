@@ -30,21 +30,27 @@ spec:
     - STREAM_TOKEN_KEY
   volumes:
     - name: storage
+      class: state
       mount: /rails/storage
       owner: 1000:1000
     - name: cache
+      class: cache
       mount: /cache
       owner: 1000:1000
     - name: movies
+      class: library
       mount: /media/movies
       files: Content/Movies
     - name: tv
+      class: library
       mount: /media/tv
       files: Content/TV
     - name: videos
+      class: library
       mount: /media/videos
       files: Content/Videos
     - name: youtube
+      class: library
       mount: /media/youtube
       files: Content/YouTube
   routes:
@@ -97,6 +103,8 @@ spec:
       - tv
       - videos
       - youtube
+requires:
+  fog: v0.15.32           # volume classes
 options:
   - key: repo
     label: Git repository
